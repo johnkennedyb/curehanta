@@ -133,7 +133,7 @@ export default function ContactPage() {
 
               <div className="relative rounded-3xl overflow-hidden shadow-soft-lg">
                 <Image
-                  src="https://images.unsplash.com/photo-1521791136064-7985c2d21330?w=500&h=350&fit=crop"
+                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=300&fit=crop"
                   alt="Team collaboration"
                   width={500}
                   height={350}
@@ -142,7 +142,7 @@ export default function ContactPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-dark-900/40 to-transparent" />
               </div>
 
-              <div className="bg-dark-900 rounded-3xl p-8 text-white relative overflow-hidden">
+              {/* <div className="bg-dark-900 rounded-3xl p-8 text-white relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-primary-800/20 rounded-full blur-[60px] pointer-events-none" />
                 <div className="relative">
                   <div className="flex items-center gap-3 mb-4">
@@ -161,11 +161,11 @@ export default function ContactPage() {
                     Sign Up for Alerts
                   </button>
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Form */}
-            <div className="lg:col-span-3">
+            {/* <div className="lg:col-span-3">
               <div className="bg-white rounded-3xl p-8 border border-dark-100/60 shadow-soft-xl">
                 {!submitted ? (
                   <form onSubmit={handleSubmit} className="space-y-6">
@@ -264,12 +264,12 @@ export default function ContactPage() {
                   </div>
                 )}
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
 
-      <SignupModal isOpen={signupOpen} onClose={() => setSignupOpen(false)} />
+      {/* <SignupModal isOpen={signupOpen} onClose={() => setSignupOpen(false)} /> */}
     </>
   )
 }

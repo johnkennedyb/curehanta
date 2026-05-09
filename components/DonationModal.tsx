@@ -9,7 +9,7 @@ interface DonationModalProps {
   onClose: () => void
 }
 
-const donationAmounts = [25, 50, 100, 250, 500]
+const donationAmounts = [2500, 5000, 10000, 25000, 50000]
 
 export default function DonationModal({ isOpen, onClose }: DonationModalProps) {
   const [submitted, setSubmitted] = useState(false)
@@ -63,10 +63,10 @@ export default function DonationModal({ isOpen, onClose }: DonationModalProps) {
                 <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
                   <CreditCard size={20} />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Make a Contribution</h3>
+                <h3 className="text-xl font-bold text-slate-900">Buy your Vaccine Now </h3>
               </div>
               <p className="text-slate-500 text-sm mb-4">
-                Your contribution directly supports hantavirus awareness and public health education. All transactions are secure and tax-deductible where applicable.
+                Your payment directly supports hantavirus awareness and public health education. All transactions are secure and tax-deductible where applicable.
               </p>
 
               <div className="mb-4">
